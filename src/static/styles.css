@@ -16,16 +16,45 @@ body {
 }
 
 header {
-  text-align: center;
-  padding: 20px 0;
+  padding: 20px 30px;
   margin-bottom: 30px;
   background-color: #1a237e;
   color: white;
   border-radius: 5px;
 }
 
-header h1 {
+.header-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.header-titles {
+  flex: 1;
+}
+
+.header-titles h1 {
   margin-bottom: 10px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-button {
+  background-color: #3949ab;
+  color: white;
+  border: 1px solid transparent;
+  padding: 10px 14px;
+  border-radius: 5px;
+}
+
+.login-button:hover {
+  background-color: #5c6bc0;
 }
 
 main {
@@ -48,6 +77,16 @@ section {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
   width: 100%;
   max-width: 500px;
+}
+
+#login-panel {
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 500px;
+}
+
+#auth-notice {
+  margin-bottom: 15px;
 }
 
 section h3 {
